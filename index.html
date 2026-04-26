@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillCraft Stopwatch</title>
+    <meta name="description" content="An interactive and user-friendly stopwatch web application with lap tracking.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Roboto+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    <main class="app-container">
+        <div class="stopwatch-card">
+            <header>
+                <h1>SkillCraft Stopwatch</h1>
+            </header>
+            
+            <div class="display-container">
+                <span id="minutes" class="time-element">00</span><span class="colon">:</span><span id="seconds" class="time-element">00</span><span class="dot">.</span><span id="milliseconds" class="time-element ms">00</span>
+            </div>
+
+            <div class="controls">
+                <button id="lapResetBtn" class="btn secondary">Lap</button>
+                <button id="startStopBtn" class="btn primary">Start</button>
+            </div>
+
+            <div class="laps-container">
+                <div class="laps-header">
+                    <span>Lap</span>
+                    <span>Lap Time</span>
+                    <span>Total Time</span>
+                </div>
+                <ul id="lapsList" class="laps-list">
+                    <!-- Lap items will be injected here -->
+                </ul>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
